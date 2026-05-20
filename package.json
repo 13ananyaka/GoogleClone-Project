@@ -1,0 +1,15 @@
+{
+  "name": "google-homepage-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A responsive Google homepage clone built with React.js and Express.",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix frontend && npm install --prefix backend",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "build": "npm run build --prefix frontend",
+    "start": "npm start --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
