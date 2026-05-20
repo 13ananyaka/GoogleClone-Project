@@ -1,4 +1,4 @@
-# Google Homepage Clone
+# Google Clone
 
 A responsive Google homepage clone built with a React.js frontend and Node.js/Express backend.
 
